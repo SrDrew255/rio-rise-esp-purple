@@ -108,7 +108,7 @@ public class MainActivity extends Activity {
     }
     private int dp(float n) { return (int)(n * getResources().getDisplayMetrics().density + 0.5f); }
 
-    private static class EspPreview extends View {
+    private class EspPreview extends View {
         private final Paint p = new Paint(3);
         private boolean[] enabled = {true, true, true, true};
         private final String[] names = {"PLAYER_01", "PLAYER_02", "PLAYER_03"};
